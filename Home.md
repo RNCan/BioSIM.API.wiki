@@ -1,4 +1,4 @@
-# BioSIM.API (v0.1.2)
+# BioSIM.API (v0.1.3)
 
 **Interface of the BioSIM API Weather Generators and Simulation Models**
 
