@@ -1,7 +1,7 @@
 ## Documentation and references
 
 
-R. Saint-Amant and Fortin, M. 2026. Package BioSIM.API. Version 0.1.2. [PDF documentation](https://github.com/RNCan/BioSIM.API/tree/main/docs/BioSIM.API_0.1.2.pdf)
+R. Saint-Amant and Fortin, M. 2026. Package BioSIM.API. Version 0.1.2. [PDF documentation](https://github.com/RNCan/BioSIM.API/tree/main/docs/BioSIM_API_Manual.pdf)
 
 Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for weather generation and pest development simulation in North America. Environmental Modelling & Software 157: 105476 doi: [10.1016/j.envsoft.2022.105476](https://doi.org/10.1016/j.envsoft.2022.105476) (Open Access)
 
@@ -77,17 +77,27 @@ remotes::install_url("https://github.com/RNCan/BioSIM.API/releases/download/v0.1
 ## Examples
 
 The package includes two examples:
+~~~R
+#load the package
+library(BioSIM.API)
+~~~
 
 ~~~R
-library(BioSIM.API)
+#Gypsy Moth phenology example by graphic
 Loc <- data.frame(Name="Somewhere", Latitude=46, Longitude=-76);
 Year <- as.numeric(format(Sys.Date(), "%Y"))+1;
-PlotGypsyMoth(Loc, Year = 2027);
+PlotGypsyMoth(Loc, Year);
 ~~~
 
 ~~~R
-PlotSpruceBudworm(Loc, Year = 2027);
+#Spuce Budworm phenology example by graphic
+Loc <- data.frame(Name="Somewhere", Latitude=46, Longitude=-76);
+Year <- as.numeric(format(Sys.Date(), "%Y"))+1;
+PlotSpruceBudworm(Loc, Year);
 ~~~
+
+<img src="https://github.com/RNCan/BioSIM.API/wiki/SpuceBudwormExample.svg" alt="spruceBudwormExampleWithTitle" width="500"/>
+
 
 ## Known issues 
 
@@ -97,11 +107,4 @@ PlotSpruceBudworm(Loc, Year = 2027);
 
 Date | Version released | Features and bugs fixed | Comments
 ---------- | ---------- | ---------- | ------ 
-2024-08-12 | [1.0.5](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_1.0.5.tar.gz/download) | Bug [#BioSimJava2](https://github.com/RNCan/BioSimClient_Java/issues/2)
-2023-06-15 | [1.0.4](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_1.0.4.tar.gz/download) | Bug [#GH5](https://github.com/RNCan/BioSimClient_R/issues/5) | Server message is no longer displayed after each function call.
-2023-06-11 | [1.0.3](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_1.0.3.tar.gz/download) | Bug [#GH2](https://github.com/RNCan/BioSimClient_R/issues/2) and Feature [#GH3](https://github.com/RNCan/BioSimClient_R/issues/3) | Observed normals for 1991-2020 are now available. Using citation("BioSIM") now provides the appropriate reference for citation.
-2022-02-10 | [1.0.0](https://github.com/RNCan/BioSimClient_R/releases/download/v1.0.0/BioSIM_1.0.0.tar.gz) | Bugs [#40](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/40/), [#41](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/41/) | Refactoring to comply with the new server implementation in C#
-2021-10-28 | [0.3.0-41](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_0.3.0-41.tar.gz/download) | Bug [#39](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/39/) | Deprecating function getModelOutput and creating new generateModelOutput function with better signature.
-2021-06-07 | [0.3.0-38](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_0.3.0-38.tar.gz/download) | Features [#13](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/13/), [#15](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/15/), [#16](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/16/), [#18](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/18/), [#21](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/21/), [#22](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/22/), [#23](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/23/), [#25](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/25/), [#26](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/26/), [#30](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/30/), [#37](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/37/) and Bugs [#19](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/19/), [#24](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/24/), [#31](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/31/), [#34](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/34/) | Internal handling of the variables, adding a configuration function, adding a replication argument for the model in the modelOutput function. Now depends on J4R 1.1.0.
-2020-08-27 | [0.2.0](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_0.2.0-13.tar.gz/download)  | Features [#4](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/4/), [#5](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/5/), [#6](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/6/), [#7](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/7/), [#8](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/8/), [#9](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/9/), [#10](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/10/), and [#11](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/11/) and Bug [#12](https://sourceforge.net/p/mrnfforesttools/biosimclient/tickets/12/) | 
-2020-05-06 | 0.1.0  | | First stable version
+2026-12-01 | [0.1.3](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_1.0.5.tar.gz/download) | Bug [#BioSimJava2](https://github.com/RNCan/BioSimClient_Java/issues/2)
