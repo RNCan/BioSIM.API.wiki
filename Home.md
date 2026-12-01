@@ -20,6 +20,6 @@ Provides tools to run temperature-driven simulation models, generate regional we
 | [[is_valid_location]] | Utility function to verify location |
 | [[is_valid_period]] | Utility function to verify location |
 | [[is_valid_RCP]] | Utility function to verify location |
-| [[is_valid_Source]] | Utility function to verify location |
+| [[is_valid_source]] | Utility function to verify location |
 | [[PlotGypsyMoth]] | plot a graphic of gypsy moth phenology model |
 | [[PlotSpruceBudworm]] | plot a graphic of spruce budwrom phenology model |
