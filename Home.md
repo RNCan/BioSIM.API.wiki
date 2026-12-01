@@ -1,17 +1,25 @@
-# BioSIM.API Function Reference
+# BioSIM.API (v0.1.2)
 
-Welcome to the **BioSIM.API** documentation wiki. Select a function below to view its usage, arguments, and examples:
+**Interface of the BioSIM API Weather Generators and Simulation Models**
 
-- [[BioSIMExecute.Rd]] — Generate a meteorological time series and apply a model.
-- [[BioSIMModelDefaultParameters.Rd]] — Provide default parameters for a particular model
-- [[BioSIMModelHelp.Rd]] — Provide help for a particular model
-- [[BioSIMModelList.Rd]] — Return the list of models available in BioSIM
-- [[BioSIMNormals.Rd]] — Return the monthly normals for a period
-- [[convert_param_to_string.Rd]] — Utility function to convert default parameter list into input parameters string
-- [[is_valid_CCModel.Rd]] — Utility function to verify location
-- [[is_valid_location.Rd]] — Utility function to verify location
-- [[is_valid_period.Rd]] — Utility function to verify location
-- [[is_valid_RCP.Rd]] — Utility function to verify location
-- [[is_valid_Source.Rd]] — Utility function to verify location
-- [[PlotGypsyMoth.Rd]] — plot a graphic of gypsy moth phenology model
-- [[PlotSpruceBudworm.Rd]] — plot a graphic of spruce budwrom phenology model
+Provides tools to run temperature-driven simulation models, generate regional weather forecasts, and analyze seasonal biology events using the BioSIM Web API.
+
+---
+
+## Function Reference
+
+| Function | Description |
+| :--- | :--- |
+| [[BioSIMExecute]] | Generate a meteorological time series and apply a model. |
+| [[BioSIMModelDefaultParameters]] | Provide default parameters for a particular model |
+| [[BioSIMModelHelp]] | Provide help for a particular model |
+| [[BioSIMModelList]] | Return the list of models available in BioSIM |
+| [[BioSIMNormals]] | Return the monthly normals for a period |
+| [[convert_param_to_string]] | Utility function to convert default parameter list into input parameters string |
+| [[is_valid_CCModel]] | Utility function to verify location |
+| [[is_valid_location]] | Utility function to verify location |
+| [[is_valid_period]] | Utility function to verify location |
+| [[is_valid_RCP]] | Utility function to verify location |
+| [[is_valid_Source]] | Utility function to verify location |
+| [[PlotGypsyMoth]] | plot a graphic of gypsy moth phenology model |
+| [[PlotSpruceBudworm]] | plot a graphic of spruce budwrom phenology model |
