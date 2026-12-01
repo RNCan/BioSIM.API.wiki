@@ -108,4 +108,4 @@ PlotSpruceBudworm(Loc, Year);
 
 Date | Version released | Features and bugs fixed | Comments
 ---------- | ---------- | ---------- | ------ 
-2026-12-01 | [0.1.3](https://sourceforge.net/projects/biosimclient.mrnfforesttools.p/files/BioSIM_1.0.5.tar.gz/download) | Bug [#BioSimJava2](https://github.com/RNCan/BioSimClient_Java/issues/2)
+2026-12-01 | [0.1.3](https://github.com/RNCan/BioSIM.API/releases#release-v0.1.3) | Bug
