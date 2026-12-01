@@ -76,19 +76,17 @@ remotes::install_url("https://github.com/RNCan/BioSIM.API/releases/download/v0.1
 
 ## Examples
 
-The package includes two locations in a data.frame object called twoLocationsInSouthernQuebec. These two locations can be accessed as follows:
+The package includes two examples:
 
 ~~~R
-library(BioSIM)
-locations <- BioSIM::twoLocationsInSouthernQuebec
-print(locations)
+library(BioSIM.API)
+Loc <- data.frame(Name="Somewhere", Latitude=46, Longitude=-76);
+Year <- as.numeric(format(Sys.Date(), "%Y"))+1;
+PlotGypsyMoth(Loc, Year = 2027);
 ~~~
 
 ~~~R
-  KeyID   Name Latitude Longitude Elevation
-1     1 Quebec    46.87    -71.25       114
-2     2  Sorel    46.03    -73.12        15
->
+PlotSpruceBudworm(Loc, Year = 2027);
 ~~~
 
 ## Known issues 
