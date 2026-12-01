@@ -4,6 +4,7 @@
 
 Provides tools to run temperature-driven simulation models, generate regional weather forecasts, and analyze seasonal biology events using the BioSIM Web API.
 
+The BioSIM.API package is meant to provide a interface to the BioSIM Web API that implements the [BioSIM application](https://cfs.nrcan.gc.ca/projects/133) developed by the Canadian Forest Service.
 ---
 
 ## Function Reference
@@ -26,7 +27,8 @@ Provides tools to run temperature-driven simulation models, generate regional we
 ## Documentation and references
 
 
-R. Saint-Amant and Fortin, M. 2026. Package BioSIM.API. Version 0.1.2. [PDF documentation](https://github.com/RNCan/BioSIM.API/tree/main/docs/BioSIM_API_Manual.pdf)
+R. Saint-Amant and Fortin, M. 2026. Package BioSIM.API. Latest version can be find here: [View the PDF Manual](https://github.com/RNCan/BioSIM.API/tree/main/docs/BioSIM_API_Manual.pdf)
+
 
 Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for weather generation and pest development simulation in North America. Environmental Modelling & Software 157: 105476 doi: [10.1016/j.envsoft.2022.105476](https://doi.org/10.1016/j.envsoft.2022.105476) (Open Access)
 
@@ -34,9 +36,6 @@ Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for 
 
 From time to time, the Web API has to go offline for maintenance. Please visit https://github.com/RNCan/BioSimClient_CSharp/wiki#news to get aware of planned maintenance windows as well as the current status of the Web API. 
 
-## Introduction
-
-The BioSIM package is meant to provide a connection to a Web API that implements the [BioSIM](https://cfs.nrcan.gc.ca/projects/133) application developed by the Canadian Forest Service. 
 
 
 ## How to get the sources
@@ -114,6 +113,9 @@ Year <- as.numeric(format(Sys.Date(), "%Y"))+1;
 PlotGypsyMoth(Loc, Year);
 ~~~
 
+<img src="https://github.com/RNCan/BioSIM.API/wiki/GypsyMothExample.svg" alt="spruceBudwormExampleWithTitle" width="750"/>
+
+
 ~~~R
 #Spuce Budworm phenology example by graphic
 Loc <- data.frame(Name="Somewhere", Latitude=46, Longitude=-76);
@@ -121,7 +123,7 @@ Year <- as.numeric(format(Sys.Date(), "%Y"))+1;
 PlotSpruceBudworm(Loc, Year);
 ~~~
 
-<img src="https://github.com/RNCan/BioSIM.API/wiki/SpuceBudwormExample.svg" alt="spruceBudwormExampleWithTitle" width="500"/>
+<img src="https://github.com/RNCan/BioSIM.API/wiki/SpuceBudwormExample.svg" alt="spruceBudwormExampleWithTitle" width="750"/>
 
 
 ## Known issues 
