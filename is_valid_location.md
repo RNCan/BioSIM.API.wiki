@@ -32,3 +32,4 @@ loc_str="KeyID,Name,Latitude,Longitude,Elevation
 is_valid_location( read.csv(text=loc_str), stopOnError=FALSE );
 ```
 
+
